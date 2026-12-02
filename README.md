@@ -2,7 +2,14 @@
 
 **A desktop study planner that reads a student's university courses, schedules their study before every exam, and hands today's session to Claude with one click.**
 
-<!-- ▼▼▼ DEMO VIDEO: drag your .mp4 here in the GitHub editor, then delete this line. ▼▼▼ -->
+
+
+Uploading Sorti-Video.mp4…
+
+
+
+Uploading Sorti-Video.mp4…
+
 
 <p align="center">
   <a href="https://github.com/PedroPabl0/sorti/releases/latest"><b>⬇️ Download for Windows</b></a>
